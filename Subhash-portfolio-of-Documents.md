@@ -2,9 +2,9 @@
 # Sub title
 This is my document.
 
-|column1 | column2 | column3|column4|
+|column1 |column2 |column3|column4|
+---|---|---
 
-.....|.....|....|....|
 
 
 | col1 | col2 | col3 |
