@@ -1,5 +1,5 @@
 # Title of Document
-# Sub title
+## Sub title
 This is my document.
 
 | column 1 | column 2 | column 3 |
